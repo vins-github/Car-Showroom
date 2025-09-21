@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/cars.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/cars.js" defer></script>
+    <title>Home - Diamond Cut Motors</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container-bar">
+            <div class="logo">
+                <img src="../assets/DiamondCut-Logo.png" alt="Logo">
+            </div>
+            <nav class="navbar">
+                <a href="home.html">Home</a>
+                <a href="cars.html">Cars</a>
+                <a href="showroom.html">Showroom</a>
+                <a href="aboutUS.html">About Us</a>
+                <a href="login.html" class="btn-login">Login</a>   
+            </nav>
+            <div class="hamburger-menu" id="hamburger-menu">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+</header>
+
+<h1 class="top">Our Model Cars</h1>
+
+
+<div class="radio-box">
+    <div class="radio-inputs">
+        <label class="radio">
+            <input type="radio" name="car-type" value="bmw" checked onclick="showContent()">
+            <span class="name">BMW</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="car-type" value="mercedes" onclick="showContent()">
+            <span class="name">Mercedes-Benz</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="car-type" value="porsche" onclick="showContent()">
+            <span class="name">Porsche</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="car-type" value="ferrari" onclick="showContent()">
+            <span class="name">Ferrari</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="car-type" value="tesla" onclick="showContent()">
+            <span class="name">Tesla</span>
+        </label>
+    </div>
+</div>
+
+<div class="radio-box">
+    <div class="radio-inputs">
+        <label class="radio">
+            <input type="radio" name="car-condition" value="new" id="new-radio" checked onclick="showContent()">
+            <span class="name">New</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="car-condition" value="used" id="used-radio" onclick="showContent()">
+            <span class="name">Used</span>
+        </label>
+    </div>
+</div>
+
+<div class="content bmw-new-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/bmw/cq5dam.resized.img.585.low.time1627456607957.png" alt="BMW">
+            <h3>BMW M4</h3>
+            <div class="price"><span>Price: </span> $100,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 300km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    
+        <div class="box">
+            <img src="../assets/bmw/cq5dam.resized.img.585.low.time1623070858349.png" alt="BMW">
+            <h3>BMW X4</h3>
+            <div class="price"><span>Price: </span> $65,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 200km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    
+        <div class="box">
+            <img src="../assets/bmw/cq5dam.resized.img.585.low.time1650309177782.png" alt="BMW">
+            <h3>BMW 7 Series</h3>
+            <div class="price"><span>Price: </span> $90,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2022
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+<div class="content bmw-used-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/bmw/cq5dam.resized.img.585.low.time1621944828394.png" alt="BMW">
+            <h3>BMW I4</h3>
+            <div class="price"><span>Price: </span> $50,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Full electric
+                <span class="dot"></span> 200km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    
+        <div class="box">
+            <img src="../assets/bmw/cq5dam.resized.img.585.low.time1664252807701.png" alt="BMW">
+            <h3>BMW Z4</h3>
+            <div class="price"><span>Price: </span> $65,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 200km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+
+<div class="content mercedes-new-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/mercedes/maybach-s-class_available-models_554-x-369.webp" alt="Mercedes-Benz">
+            <h3>Mercedes-Maybach S-Class</h3>
+            <div class="price"><span>Price: </span> $70,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2024
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/mercedes/eqa250.webp" alt="Mercedes-Benz">
+            <h3>EQA</h3>
+            <div class="price"><span>Price: </span> $70,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2024
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Full electric
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/mercedes/sl-43_available-models_554-x-369-1.webp" alt="Mercedes-Benz">
+            <h3>Mercedes-AMG SL 43</h3>
+            <div class="price"><span>Price: </span> $70,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2022
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+        
+    </div>
+</div>
+
+<div class="content mercedes-used-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/mercedes/s-class_available-models_554-x-369.webp" alt="Mercedes-Benz">
+            <h3>S-Class</h3>
+            <div class="price"><span>Price: </span> $75,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 275km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/mercedes/g-class_available-models_554-x-369.webp" alt="Mercedes-Benz">
+            <h3>Mercedes-AMG G 63</h3>
+            <div class="price"><span>Price: </span> $40,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2022
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Diesel
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+        
+    </div>
+</div>
+
+
+
+<div class="content porsche-new-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/porsche/porsche-normal (1).webp" alt="Porsche">
+            <h3>Porsche 911</h3>
+            <div class="price"><span>Price: </span> $100,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/porsche/porsche-normal (3).webp" alt="Porsche">
+            <h3>Porsche Panamera</h3>
+            <div class="price"><span>Price: </span> $90,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/porsche/porsche-normal (2).webp" alt="Porsche">
+            <h3>Porsche Taycan</h3>
+            <div class="price"><span>Price: </span> $95,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        </div>
+     </div>
+</div>
+
+<div class="content porsche-used-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/porsche/porsche-normal (4).webp" alt="Porsche Used">
+            <h3>Porsche Macan</h3>
+            <div class="price"><span>Price: </span> $45,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021\2
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/porsche/porsche-normal.webp" alt="Porsche Used">
+            <h3>Porsche 718</h3>
+            <div class="price"><span>Price: </span> $50,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+
+<div class="content ferrari-new-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/ferrari/649ec892a3933d0095d12040-ferrari-models-menu-2023-cards-296-gtb.avif" alt="Ferrari">
+            <h3>Ferrari 296 GTB</h3>
+            <div class="price"><span>Price: </span> $110,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 350km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/ferrari/649ec877f6396100889d6e16-ferrari-models-menu-2023-cards-sf90-spider.avif" alt="Ferrari">
+            <h3>Ferrari Spider</h3>
+            <div class="price"><span>Price: </span> $120,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 400km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/ferrari/649ec8a6e4a85f0089b49315-ferrari-models-menu-2023-cards-296-gts.avif" alt="Ferrari">
+            <h3>Ferrari 296 GTS</h3>
+            <div class="price"><span>Price: </span> $100,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline 
+                <span class="dot"></span> 375km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/ferrari/649ec8d5e4a85f0089b49316-ferrari-models-menu-2023-cards-ferrari-roma.avif" alt="Ferrari">
+            <h3>Ferrari Roma</h3>
+            <div class="price"><span>Price: </span> $100,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2023
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 325km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+<div class="content ferrari-used-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/ferrari/649ec85da3933d0095d1203f-ferrari-models-menu-2023-cards-sf90-stradale.avif" alt="Ferrari Used">
+            <h3>Ferrari Stradale</h3>
+            <div class="price"><span>Price: </span> $70,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Gasoline
+                <span class="dot"></span> 300km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+<div class="content tesla-new-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/Tesla/Mega-Menu-Vehicles-Model-3-Performance-LHD.avif" alt="Tesla">
+            <h3>Tesla Model 3</h3>
+            <div class="price"><span>Price: </span> $85,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2024
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Electric
+                <span class="dot"></span> 250km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/Tesla/Mega-Menu-Vehicles-Model-S.avif" alt="Tesla">
+            <h3>Tesla Model S</h3>
+            <div class="price"><span>Price: </span> $90,000/-</div>
+            <p>
+                <span class="dot"></span> New
+                <span class="dot"></span> 2024
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Electric
+                <span class="dot"></span> 275km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+
+<div class="content tesla-used-content">
+    <div class="wrapper">
+        <div class="box">
+            <img src="../assets/Tesla/Mega-Menu-Vehicles-Cybertruck-1x.avif" alt="Tesla Used">
+            <h3>Tesla Cybertruck</h3>
+            <div class="price"><span>Price: </span> $50,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Electric
+                <span class="dot"></span> 200km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/Tesla/Mega-Menu-Vehicles-Model-X.avif" alt="Tesla Used">
+            <h3>Tesla Model X</h3>
+            <div class="price"><span>Price: </span> $65,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Electric
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="box">
+            <img src="../assets/Tesla/Mega-Menu-Vehicles-Model-Y.avif" alt="Tesla Used">
+            <h3>Tesla Mdodel Y</h3>
+            <div class="price"><span>Price: </span> $60,000/-</div>
+            <p>
+                <span class="dot"></span> Used
+                <span class="dot"></span> 2021
+                <span class="dot"></span> Automatic
+                <span class="dot"></span> Electric
+                <span class="dot"></span> 220km/h
+            </p>
+            <a href="#" class="btn">Check Out</a>
+        </div>
+    </div>
+</div>
+    
+
+    <h1 class="top">Our Partners Brand</h1>
+    <div class="logos">
+        <div class="logos-slider">
+        <img src="../assets/logo/bmw.jpeg">
+        <img src="../assets/logo/download.png">
+        <img src="../assets/logo/mercedes.jpeg">
+        <img src="../assets/logo/porsche.jpeg">
+        <img src="../assets/logo/tesla.png">
+        </div>
+    </div>
+
+
+
+    <footer class="footer-distributed">
+        <div class="footer-left">
+            <h3>DC<span>Motors</span></h3>
+            <p class="footer-links">
+                <a href="/html/home.html" class="link-1">Home</a>
+                <a href="/html/cars.html">Cars</a>
+                <a href="/html/showroom.html">Showroom</a>
+                <a href="/html/aboutUS.html">About Us</a>
+                <a href="/html/login.html">Login</a>
+            </p>
+            <p class="footer-company-name">DC Motors © 2015</p>
+        </div>
+
+        <div class="footer-center">
+            <div>
+                <p><span>Contact Us</span></p>
+            </div>
+            <div>
+                <p>+62 123456789</p>
+            </div>
+            <div>
+                <p>DCmotors@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-right">
+            <p class="footer-company-about">
+                <span>About the company</span>
+                Exclusive luxury cars, exceptional service – "Dream Your Car, It's Yours." Making your dream car a reality.            </p>
+            <div class="footer-icons">
+                <a href="#"><img src="../assets/facebook-icon.png" alt="Facebook"></a>
+                <a href="#"><img src="../assets/instagram-icon.png" alt="Instagram"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

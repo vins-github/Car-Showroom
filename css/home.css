@@ -1,0 +1,226 @@
+main {
+    padding: 20px 50px; 
+}
+
+.jumbotron {
+    background-image: url('../assets/realistic-car-headlights-ad-composition-headlights-with-green-purple-illumination/home\ car.jpg');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    color: white;
+    width: 100vw; 
+    height: 100vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: flex-end; 
+    text-align: left; 
+}
+
+.jumbotron .tagline {
+    max-width: 50%; 
+    padding: 20px; 
+    border-radius: 10px; 
+    font-size: 25px;
+}
+
+#welcome {
+    justify-content: flex-end;
+    text-align: center;
+    font-size: 2em;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 3.1em;
+}
+
+/* icons */
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* slider start */
+.gallery {
+    width: 1000px;
+    display: flex;
+    overflow-x: scroll;
+}
+
+.gallery h3 {
+    text-align: center;
+}
+
+.gallery div {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    padding: 1px;
+    flex: none;
+}
+
+.gallery div img {
+    width: 100%;
+    transition: 0.5s;
+}
+
+.gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10% auto;
+}
+
+#backBtn, #nextBtn {
+    width: 50px;
+    cursor: pointer;
+    margin: 40px;
+}
+
+.gallery div img:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+/* popular vehicle */
+.heading {
+    text-align: center;
+    padding-bottom: 2rem;
+    font-size: 2.5rem;
+    color: black;
+}
+
+.vehicles .heading {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    padding: 10px;
+    flex: none; 
+}
+
+.wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.box {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box h3 {
+    margin: 20px 0;
+}
+
+.box .price {
+    font-size: 1.2em;
+    color: #333;
+    margin: 10px 0;
+}
+
+.box p {
+    font-size: 1em;
+    color: #666;
+}
+
+.box .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: burlywood;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.box .btn:hover {
+    background: darkgoldenrod;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 20px; 
+    }
+
+    .jumbotron {
+        height: auto;
+        text-align: center; 
+    }
+
+    .jumbotron .tagline {
+        max-width: 100%;
+        font-size: 1.2em; 
+        padding: 10px; 
+    }
+
+    h1 {
+        font-size: 2em; 
+    }
+
+    #welcome {
+        font-size: 1.5em; 
+    }
+
+    .gallery {
+        width: 100%;
+    }
+
+    #backBtn, #nextBtn {
+        padding: 10px 10px 10px 10px;        
+        margin: 0px;
+    }
+
+    .gallery div {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .gallery div span {
+        flex: 0 0 100%;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery div img {
+        width: 100%;
+        max-width: 100%; /* Prevent images from exceeding container width */
+    }
+
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 1.5em;
+    }
+
+    .vehicles .heading {
+        font-size: 1.5em;
+    }
+}
